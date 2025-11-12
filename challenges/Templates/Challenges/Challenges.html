@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+{% extends "base.html" %}
+{% load static %}
+
+
+{% block page_title%}
+ {{ month_name|title }} CHALLENGE ! 
+{% endblock %}
+
+{% block content %}
+ <h1>{{ month_name|title }} CHALLENGE!</h1>   <!--|title pipe is used for capitalizing month name-->
+ {%if text is not None %}
+  <h2>{{ text }}</h2>
+ {%else %}
+  <p class="fallback">There is no challenge for this month yet!</p>
+ {% endif %}
+{% endblock %}
